@@ -1,16 +1,18 @@
-# bd_active_app
+# BD Active Fitness App
 
-A new Flutter project.
+A Flutter-based fitness tracking application designed to help users log workouts, track nutrition, and monitor progress.
 
-## Getting Started
+## Features
+- User authentication (Firebase)
+- Workout logging
+- Nutrition tracking
+- Profile management with avatars
+- Real-time dashboard updates
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter (Frontend)
+- Firebase Authentication
+- Cloud Firestore
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Britany Dukes
